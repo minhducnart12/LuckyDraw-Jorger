@@ -1,0 +1,34 @@
+Để đăng nhập quản trị, mở index.html rồi thêm #quan-tri vào cuối địa chỉ và nhấn Enter. Bấm logo JORGER để quay về. Mở bảng kết quả bằng #ket-qua.
+
+JORGER | TÂN GIA VINH HOA – Ngựa vàng nhả ngọc
+Giải nén toàn bộ thư mục rồi mở index.html trong Chrome hoặc Edge.
+Có thể đăng toàn bộ nội dung thư mục lên GitHub Pages hoặc hosting tĩnh.
+
+1. Bản đầu có 200 mã giả để diễn tập. Mật khẩu quản trị ban đầu: JORGER2026.
+2. Trước buổi thật, sao lưu JSON nếu cần, chọn Xóa khách hàng và kết quả, xác nhận và gõ XÓA. Cấu hình giải và mật khẩu được giữ lại. Trong Khách hàng, tải CSV mẫu và nhập lại danh sách. Nếu dùng Excel hãy định dạng hai cột mã, điện thoại là Văn bản trước khi nhập; nhập XLSX không mã hóa. Tệp có lỗi sẽ bị từ chối toàn bộ để tránh nhập dở.
+3. Kiểm tra thứ tự giải, ảnh, quà từng lượt, âm thanh và thời gian quay trong Quản trị. Sử dụng một tab điều khiển trên cùng một máy, cùng trình duyệt trong suốt chương trình.
+4. Nhấn Space để bắt đầu quay. Sau khi công bố, bấm Xác nhận kết quả. Mã vắng mặt bị loại khỏi tất cả lượt tiếp theo, lý do được giữ trong nhật ký. Nếu tải lại giữa hiệu ứng, mã đã chọn sẽ xuất hiện để tiếp tục xử lý.
+5. F toàn màn hình. O bật/tắt giao diện OBS. Dùng Chụp cửa sổ với khung hình 16:9. Chuyển sang Kết quả trước khi bật OBS để trình chiếu bảng cuối buổi.
+6. Xuất Excel (SpreadsheetML .xml, mở bằng Microsoft Excel), CSV hoặc chọn In / Lưu PDF. Sao lưu JSON để chuyển tiến trình giữa máy hoặc giữa bản online và offline. JSON chứa dữ liệu đầy đủ, gồm điện thoại và mật khẩu quản trị. Mật khẩu là khóa giao diện trên máy điều khiển. Người có quyền truy cập dữ liệu trình duyệt có thể sửa dữ liệu.
+
+Mã tham gia có dạng JG000 đến JG999, tối đa 1.000 mã riêng biệt. Khi quay chỉ ba chữ số chuyển động. Danh sách mẫu mới gồm JG000–JG199.
+
+Để quay lại từ đầu với cùng danh sách mã, chọn Quản trị → Cài đặt và sao lưu → Đặt lại kết quả quay.
+
+Trên sân khấu, bấm trực tiếp vào dòng giải trong bảng Cơ cấu giải thưởng trước khi quay. Giải đang chọn tiếp tục cho đến khi hết suất hoặc bạn chọn giải khác.
+
+Sau khi lưu lý do vắng mặt, sân khấu chờ tại cùng giải. Bấm Bắt đầu quay khi muốn quay bù.
+
+Mỗi mã JG chỉ trúng một lần trong buổi quay. Các mã cùng số điện thoại được xét độc lập.
+
+Trong Quản trị → Cài đặt và sao lưu, nhập số giây nguyên từ 1 trở lên rồi lưu cài đặt. Áp dụng cho cả quay thử và quay chính thức.
+
+Quản trị → Giải thưởng → Nhóm được quay. Chọn nhóm cho từng hạng giải. Áp dụng cho mọi lượt còn lại của hạng giải đó. Khách chưa phân nhóm chỉ tham gia khi chọn Tất cả khách hàng.
+
+Mỗi giải có một dòng riêng. Chọn nhóm độc lập cho từng dòng trong Quản trị → Giải thưởng.
+
+Quản trị → Giải thưởng → Đối tượng quay → Theo danh sách mã. Nhập các mã đã đăng ký rồi bấm Lưu. Ví dụ JG001, JG025, JG168. Xem số mã đủ điều kiện trong Quản trị.
+
+Quay thử dùng toàn bộ mã JG hợp lệ trong danh sách, kể cả mã đã trúng hoặc vắng mặt. Quay chính thức xét theo điều kiện của từng giải và loại các mã đã sử dụng.
+
+Thời gian tự quay được chia đều cho 3 ô số. Nếu đặt 30 giây, các ô chốt ở giây 10, 20 và 30. Đồng hồ đếm từ đầu đến từng lần chốt.
